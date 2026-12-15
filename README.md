@@ -112,6 +112,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | [0383-ransom-note](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0541-reverse-string-ii) |
 | [0771-jewels-and-stones](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0771-jewels-and-stones) |
 | [4006-count-valid-prefixes](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/4006-count-valid-prefixes) |
 ## Bit Manipulation
@@ -149,6 +150,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | [0349-intersection-of-two-arrays](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0392-is-subsequence) |
+| [0541-reverse-string-ii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0541-reverse-string-ii) |
 ## Binary Search
 |  |
 | ------- |

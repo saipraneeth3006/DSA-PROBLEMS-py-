@@ -39,6 +39,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0392-is-subsequence) |
 | [1025-divisor-game](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/1025-divisor-game) |
 | [1406-stone-game-iii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/1406-stone-game-iii) |
 ## Hash Table
@@ -110,6 +111,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | [0344-reverse-string](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0392-is-subsequence) |
 | [0771-jewels-and-stones](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0771-jewels-and-stones) |
 | [4006-count-valid-prefixes](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/4006-count-valid-prefixes) |
 ## Bit Manipulation
@@ -146,6 +148,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | [0344-reverse-string](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0392-is-subsequence) |
 ## Binary Search
 |  |
 | ------- |

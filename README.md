@@ -23,6 +23,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | [0645-set-mismatch](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0704-binary-search) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0832-flipping-an-image](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0832-flipping-an-image) |
 | [0888-fair-candy-swap](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0888-fair-candy-swap) |
 | [1406-stone-game-iii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -120,6 +121,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | ------- |
 | [0268-missing-number](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0645-set-mismatch) |
+| [0832-flipping-an-image](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0832-flipping-an-image) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -151,6 +153,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | [0350-intersection-of-two-arrays-ii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0541-reverse-string-ii) |
+| [0832-flipping-an-image](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0832-flipping-an-image) |
 ## Binary Search
 |  |
 | ------- |
@@ -183,6 +186,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0832-flipping-an-image) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [4020-elevator-requests-i](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/4020-elevator-requests-i) |
 ## Enumeration
@@ -226,4 +230,8 @@ these are the python problems that I have solved in leetcode (1st sem)
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0169-majority-element) |
+## Matrix
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->

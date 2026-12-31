@@ -115,6 +115,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | [0392-is-subsequence](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0541-reverse-string-ii) |
 | [0771-jewels-and-stones](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0771-jewels-and-stones) |
+| [1768-merge-strings-alternately](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/1768-merge-strings-alternately) |
 | [4006-count-valid-prefixes](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/4006-count-valid-prefixes) |
 ## Bit Manipulation
 |  |
@@ -154,6 +155,7 @@ these are the python problems that I have solved in leetcode (1st sem)
 | [0392-is-subsequence](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0541-reverse-string-ii) |
 | [0832-flipping-an-image](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/0832-flipping-an-image) |
+| [1768-merge-strings-alternately](https://github.com/saipraneeth3006/DSA-PROBLEMS-py-/tree/master/1768-merge-strings-alternately) |
 ## Binary Search
 |  |
 | ------- |
